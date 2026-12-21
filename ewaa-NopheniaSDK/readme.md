@@ -8,7 +8,7 @@ helperAPI + templates for modding **nophenia**.
 
 ## use in ur mod
 ```
-const API = preload("res://mods-unpacked/ewaa-NopheniaSDK/nophenia_api.gd)
+const API = preload("res://mods-unpacked/ewaa-NopheniaSDK/nophenia_api.gd")
 afterwards call stuff
 
 every function is documented in nophenia_api.gd (docs are ## comments right above each function).
