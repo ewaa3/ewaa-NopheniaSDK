@@ -1,0 +1,17 @@
+{
+  "name": "PhoneScreenTemplate",
+  "namespace": "ewaa",
+  "version_number": "1.0.0",
+  "description": "oooeh.. adds a button + option into menu(phone) with this sdk!",
+  "website_url": "",
+  "dependencies": ["ewaa-NopheniaSDK"],
+  "extra": {
+	"godot": {
+	  "authors": ["ewaa"],
+	  "compatible_mod_loader_version": ["7.0.1"],
+	  "compatible_game_version": ["1.0"],
+	  "incompatibilities": [],
+	  "config_schema": {}
+	}
+  }
+}

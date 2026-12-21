@@ -1,0 +1,17 @@
+{
+  "name": "basicmod",
+  "namespace": "ewaa",
+  "version_number": "1.0.0",
+  "description": "minimal manifest for u.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+	"godot": {
+	  "authors": ["ewaa"],
+	  "compatible_mod_loader_version": ["7.0.1"],
+	  "compatible_game_version": ["1.0"],
+	  "incompatibilities": [],
+	  "config_schema": {}
+	}
+  }
+}
