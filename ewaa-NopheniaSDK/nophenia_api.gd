@@ -112,7 +112,7 @@ static func load_res(name: String):
 
 ## Play a sound through the game's audio helper.
 ## name = resource short name ("awoo", "step_regular"...).
-## pitch_range: 0.0 fixed, 0.1 = +/-10%. vol = linear gain.
+## pitch_range: 1.0 = fixed (default). 0.1 = ±10% random, 0.2 = ±20%. vol = linear gain.
 ## bus = audio bus ("snd"); "" = game default.
 static func play_sfx(name: String, pitch_range: float = 1.0, vol: float = 0.5, bus: String = "") -> void:
 	var a := get_audio()
