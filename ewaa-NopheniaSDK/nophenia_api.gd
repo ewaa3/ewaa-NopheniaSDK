@@ -2,7 +2,7 @@ extends RefCounted
 ## NopheniaSDK API — the helper modders use :3
 ##
 ## HOW TO USE:
-##   const API = preload("res://mods-unpacked/ewaa-NopheniaSDK/addons/nophenia_sdk/nophenia_api.gd")
+##   const API = preload("res://mods-unpacked/ewaa-NopheniaSDK/nophenia_api.gd")
 ##   ...then later...
 ## do your wanted call through API.(wantedcall) like 
 ##   API.get_player()
