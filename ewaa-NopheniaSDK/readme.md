@@ -5,10 +5,13 @@ helperAPI + templates for modding **nophenia**.
 ## install
 1. Make sure ModLoader is installed.
 2. Drop the `ewaa-NopheniaSDK` folder into the game's `mods-unpacked/`.
+Alternatively, just drop nophenia_api.gd into your mod without installing the rest of SDK.
+
+but make sure to get the path to it RIGHT!!
 
 ## use in ur mod
 ```
-const API = preload("res://mods-unpacked/ewaa-NopheniaSDK/nophenia_api.gd")
+const API = preload("res://mods-unpacked/name-yourmod/nophenia_api.gd") < this thing always has to lead to api.gd!!
 ```
 afterwards call stuff through API.func()
 
