@@ -264,6 +264,7 @@ static func cfg_save(path: String, section: String, key: String, value) -> void:
 ## Get or create a phone screen under %menu with the standard
 ## margin_container/scroll_container/v_box_container layout.
 ## Set meta title/left_text/right_text. slap your stuff into v_box_container and go ham mweh
+## then use screen.get_node("margin_container/scroll_container/v_box_container")
 static func ensure_phone_screen(screen_name: String, title: String, left_text: String = "menu_nav_back", right_text: String = "menu_nav_close") -> Control:
 	var menu_node := _find_menu_node()
 	if menu_node == null: return null
@@ -306,6 +307,7 @@ static func ensure_phone_screen(screen_name: String, title: String, left_text: S
 ## Duplicate the first existing option button (phone_button.gd styling) into a
 ## new one that opens target_screen. for when you want a fancy new button that opens a screen! 
 ## icon_path = optional image for %preview_tex.
+## must match a screen created via ensure_phone_screen / an existing screen name
 static func clone_option_button(btn_name: String, target_screen_name: String, text: String, icon_path: String = "") -> Button:
 	var menu_node := _find_menu_node()
 	if menu_node == null: return null
