@@ -1,4 +1,4 @@
-# nopheniasdk
+# NopheniaSDK
 
 helperAPI + templates for modding **nophenia**.
 
@@ -9,16 +9,17 @@ helperAPI + templates for modding **nophenia**.
 ## use in ur mod
 ```
 const API = preload("res://mods-unpacked/ewaa-NopheniaSDK/nophenia_api.gd")
-afterwards call stuff
+```
+afterwards call stuff through API.func()
 
 every function is documented in nophenia_api.gd (docs are ## comments right above each function).
-```
-!!!!!!!!!!!!!!!!! IMPORTANT PLEASE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+**!!!!!!!!!!!!!!!!! IMPORTANT PLEASE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!**
 
 NopheniaSDK is a HELPER LIBRARY ya? you gotta install it with your mod
-> (it does not need load-order priority). Templates ship with
-> `dependencies: [];
-`
-``why?```
+> it doesn't need load-order priority
+
+mods ship with dependencies: [],
+**why?**
 cause it doesnt work for some reason if you put into ur mods dependencies: [ewaa-NopheniaSDK];
 so be careful!!!
